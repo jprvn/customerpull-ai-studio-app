@@ -1,0 +1,7 @@
+{
+  "name": "CustomerPull — Voice Call Assistant",
+  "description": "A voice-first AI assistant that answers inbound calls, grounds answers in a knowledge base, captures customer details, and creates a complete record for every call.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
